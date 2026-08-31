@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Riftbound Counter",
+    "slug": "riftbound-counter",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0E0A1F"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "89d64fa7-0e6a-48d1-92ba-d7ce29fc4ffa"
+      }
+    }
+  }
+}
