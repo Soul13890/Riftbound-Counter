@@ -12,7 +12,8 @@
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#0E0A1F"
-      }
+      },
+      "package": "com.soul13890.riftboundcounter"
     },
     "web": {
       "bundler": "metro"
